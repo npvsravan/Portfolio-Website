@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neellaparla Venkata Sravan Kumar Reddy - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#16a34a',
+                        secondary: '#dc2626'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.0/echarts.min.js">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-800">
+    <!-- Header -->
+    <header class="fixed w-full bg-white bg-opacity-95 shadow-sm z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="#home" class="text-xl font-semibold text-primary">Sravan Kumar</a>
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link font-medium text-gray-700 hover:text-primary">Home</a>
+                <a href="#about" class="nav-link font-medium text-gray-700 hover:text-primary">About</a>
+                <a href="#projects" class="nav-link font-medium text-gray-700 hover:text-primary">Projects</a>
+                <a href="#skills" class="nav-link font-medium text-gray-700 hover:text-primary">Skills</a>
+                <a href="#contact" class="nav-link font-medium text-gray-700 hover:text-primary">Contact</a>
+            </nav>
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="menu-toggle" class="w-10 h-10 flex items-center justify-center text-gray-700">
+                    <i class="ri-menu-line ri-lg"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white w-full border-t">
+            <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+                <a href="#home" class="py-2 font-medium text-gray-700 hover:text-primary">Home</a>
+                <a href="#about" class="py-2 font-medium text-gray-700 hover:text-primary">About</a>
+                <a href="#projects" class="py-2 font-medium text-gray-700 hover:text-primary">Projects</a>
+                <a href="#skills" class="py-2 font-medium text-gray-700 hover:text-primary">Skills</a>
+                <a href="#contact" class="py-2 font-medium text-gray-700 hover:text-primary">Contact</a>
+            </div>
+        </div>
+    </header>
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-16">
+        <div class="container mx-auto px-4 py-16">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="w-full md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Neellaparla Venkata Sravan Kumar Reddy</h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold text-primary mb-6">Software Engineer</h2>
+                    <p class="text-lg text-gray-700 mb-8 max-w-xl">
+                        I'm a passionate B.Tech student in Computer Science and Business Systems at Arjun College of Technology, with a keen interest in building responsive and user-friendly web applications using modern technologies. Currently learning both frontend and backend development, while also strengthening my knowledge of Java programming and data structures and algorithms.
+                    </p>
+                   <a onclick="confirmAndDownload()" class="inline-flex items-center px-6 py-3 bg-primary text-white font-medium rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap cursor-pointer">
+  Download PDF
+</a>
+
+<a onclick="viewResume()" class="inline-flex items-center px-6 py-3 bg-primary text-white font-medium rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap cursor-pointer">
+  View Resume
+</a>
+
+<script>
+  function confirmAndDownload() {
+    const userConfirmed = confirm("Do you want to download the PDF?");
+    if (userConfirmed) {
+      const link = document.createElement('a');
+      link.href = 'Sravan_Reddy_Resume.pdf'; 
+      link.download = 'Sravan_Reddy_Resume.pdf';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      alert("Download started! Check your downloads folder.");
+    }
+  }
+
+  
+  function viewResume() {
+    window.open('Sravan_Reddy_Resume.pdf', '_blank');
+  }
+</script>
+                </div>
+                <div class="w-full md:w-1/2 flex justify-center">
+                    <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl">
+                        <img src="https://res.cloudinary.com/dnqu6uvca/image/upload/v1751792709/Sravan_PS_Cropped_jwoyq4.png" alt="Sravan Kumar" class="w-full h-full object-cover object-top">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16">About Me</h2>
+            <div class="flex flex-col md:flex-row gap-10">
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6">Who I Am</h3>
+                    <p class="text-gray-700 mb-6">
+                        I'm a Computer Science and Business Systems student with a passion for web development and problem-solving. My journey in technology began with curiosity about how websites work, which led me to explore various programming languages and frameworks.
+                    </p>
+                    <h3 class="text-2xl font-semibold mb-4 mt-8">My Approach</h3>
+                    <div class="bg-white rounded-lg shadow-sm p-6 mb-6">
+                        <p class="text-gray-700 mb-4">
+                            I approach problem-solving with a calm and logical mindset, breaking down complex challenges into manageable steps. My methodology involves:
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 flex-shrink-0 flex items-center justify-center bg-primary rounded-full text-white mr-3 mt-1">
+                                    <i class="ri-mind-map-line text-sm"></i>
+                                </div>
+                                <span class="text-gray-700">Systematic analysis of requirements and constraints</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 flex-shrink-0 flex items-center justify-center bg-primary rounded-full text-white mr-3 mt-1">
+                                    <i class="ri-flow-chart-line text-sm"></i>
+                                </div>
+                                <span class="text-gray-700">Structured planning and solution design</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 flex-shrink-0 flex items-center justify-center bg-primary rounded-full text-white mr-3 mt-1">
+                                    <i class="ri-code-box-line text-sm"></i>
+                                </div>
+                                <span class="text-gray-700">Clean, efficient code implementation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <div class="w-6 h-6 flex-shrink-0 flex items-center justify-center bg-primary rounded-full text-white mr-3 mt-1">
+                                    <i class="ri-test-tube-line text-sm"></i>
+                                </div>
+                                <span class="text-gray-700">Thorough testing and refinement</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <p class="text-gray-700">
+                        When I'm not coding, I enjoy exploring new technologies, participating in coding challenges, and contributing to open-source projects to expand my skills and connect with the developer community.
+                    </p>
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h3 class="text-2xl font-semibold mb-6">My Expertise</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Expertise Card 1 -->
+                        <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mb-4">
+                                <i class="ri-code-s-slash-line ri-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-3">Java with DSA</h4>
+                            <p class="text-gray-600">
+                                Java programming with a solid foundational understanding of data structures and algorithms; capable of implementing intermediate-level solutions and continuously improving problem-solving skills.
+                            </p>
+                        </div>
+                        <!-- Expertise Card 2 -->
+                        <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mb-4">
+                                <i class="ri-layout-2-line ri-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-3">Frontend Development</h4>
+                            <p class="text-gray-600">
+                                Skilled in creating responsive and interactive user interfaces using HTML, CSS, and JavaScript. Focus on clean code and optimal user experience.
+                            </p>
+                        </div>
+                        <!-- Expertise Card 3 -->
+                        <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mb-4">
+                                <i class="ri-reactjs-line ri-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-3">Frameworks</h4>
+                            <p class="text-gray-600">
+                                Currently learning React JS with a basic understanding of component-based architecture and how it is used to build dynamic and scalable web applications
+                            </p>
+                        </div>
+                        <!-- Expertise Card 4 -->
+                        <div class="bg-gray-50 p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mb-4">
+                                <i class="ri-database-2-line ri-xl"></i>
+                            </div>
+                            <h4 class="text-xl font-semibold mb-3">Backend Development</h4>
+                            <p class="text-gray-600">
+                                Knowledge of server-side programming with Node.js, SQL databases, and object-oriented programming concepts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-6">My Projects</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-16">
+                Here are some of the projects I've worked on. Each project represents different skills and technologies I've mastered along my journey.
+            </p>
+            <!-- Project Filters -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="project-filter px-5 py-2 bg-primary text-white font-medium !rounded-button whitespace-nowrap" data-filter="all">Projects</button>
+                <!-- <button class="project-filter px-5 py-2 bg-white text-gray-700 font-medium !rounded-button hover:bg-gray-100 whitespace-nowrap" data-filter="react">React</button>
+                <button class="project-filter px-5 py-2 bg-white text-gray-700 font-medium !rounded-button hover:bg-gray-100 whitespace-nowrap" data-filter="java">Java</button>
+                <button class="project-filter px-5 py-2 bg-white text-gray-700 font-medium !rounded-button hover:bg-gray-100 whitespace-nowrap" data-filter="html-css-js">HTML/CSS/JS</button> -->
+            </div>
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-category="react">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=modern%20portfolio%20website%20design%20with%20clean%20layout%2C%20professional%20appearance%2C%20responsive%20design%20elements%2C%20code%20editor%20in%20background%2C%20web%20development%20concept%2C%20blue%20and%20white%20color%20scheme%2C%20high%20quality%20digital%20illustration&width=800&height=500&seq=2&orientation=landscape" alt="Portfolio Website" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+                        <p class="text-gray-600 mb-4">
+                           A responsive and modern personal portfolio website built using HTML, CSS, and JavaScript, designed to showcase my projects, skills, education, certifications, and contact information.It also integrates AI-powered elements to enhance interactivity and responsiveness.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-xs font-medium rounded-full">CSS</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-xs font-medium rounded-full">JavaScript</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-category="html-css-js">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://res.cloudinary.com/dnqu6uvca/image/upload/v1754475735/Screenshot_2025-08-06_154716_sls4ui.png" alt="Air Quality Checker" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Movies-Watchlist</h3>
+                        <p class="text-gray-600 mb-4">
+                            A responsive and dynamic movie browsing web application built using the TMDB API. The app allows users to explore trending movies, view detailed information about each title, and manage a personal watchlist. Implemented intuitive navigation, local storage-based watchlist persistence, and optimized performance for seamless user experience.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">React</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">API</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">LocalStorage</span>
+                        </div>
+                        <a href="" onclick="LiveDemo()" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-category="java">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=food%20ordering%20system%20interface%20with%20menu%20items%2C%20restaurant%20dishes%2C%20online%20ordering%20platform%2C%20payment%20options%2C%20java%20application%20UI%2C%20clean%20modern%20design%20with%20food%20imagery%2C%20high%20quality%20digital%20illustration&width=800&height=500&seq=3&orientation=landscape" alt="Food Ordering System" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Food Ordering System</h3>
+                        <p class="text-gray-600 mb-4">
+                           A Java console application that allows users to register, login, browse multiple restaurants, view their menus, and place orders from restaurants. The system also supports order summary, total bill calculation.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">Java</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">SQL</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">OOP</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-category="html-css-js">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=event%20management%20system%20interface%20with%20calendar%20view%2C%20event%20details%2C%20registration%20form%2C%20venue%20management%2C%20clean%20modern%20web%20design%2C%20event%20planning%20concept%2C%20high%20quality%20digital%20illustration&width=800&height=500&seq=4&orientation=landscape" alt="Event Management System" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Event Management System</h3>
+                        <p class="text-gray-600 mb-4">
+                            This web-based Event Management System was developed as part of my final year academic project. It enables organizers to create and manage events, while allowing participants to register, view schedules, and track their participation. The system supports user authentication, ensuring secure access for both organizers and users.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">CSS</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">JavaScript</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card bg-white rounded-lg overflow-hidden shadow-md" data-category="html-css-js">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=utility%20meter%20reading%20application%20interface%20with%20digital%20meter%20display%2C%20data%20entry%20form%2C%20usage%20graphs%2C%20monitoring%20dashboard%2C%20web%20application%20UI%2C%20clean%20modern%20design%2C%20high%20quality%20digital%20illustration&width=800&height=500&seq=5&orientation=landscape" alt="Meter Reading App" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Meter Reading Application</h3>
+                        <p class="text-gray-600 mb-4">
+                            A web application for utility companies to manage meter readings, track usage, and generate reports.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">CSS</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">JavaScript</span>
+                        </div>
+                        <a href="" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                
+                <!-- Project 6 (Hidden initially) -->
+                <!-- <div class="project-card bg-white rounded-lg overflow-hidden shadow-md hidden" data-category="react">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://readdy.ai/api/search-image?query=task%20management%20application%20with%20kanban%20board%2C%20task%20cards%2C%20progress%20tracking%2C%20user%20assignments%2C%20project%20management%20interface%2C%20clean%20modern%20web%20design%2C%20react%20application%20UI%2C%20high%20quality%20digital%20illustration&width=800&height=500&seq=7&orientation=landscape" alt="Task Manager" class="w-full h-full object-cover object-top">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Task Manager</h3>
+                        <p class="text-gray-600 mb-4">
+                            A React-based task management application with drag-and-drop functionality, task prioritization, and deadline tracking.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">React</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">Context API</span>
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-xs font-medium rounded-full">CSS</span>
+                        </div>
+                        <a href="#" class="inline-flex items-center text-primary hover:text-blue-700">
+                            <span class="mr-1">Live Demo</span>
+                            <i class="ri-external-link-line"></i>
+                        </a>
+                    </div>
+                </div> -->
+            </div>
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button id="load-more" class="px-6 py-3 bg-white border border-gray-300 text-gray-700 font-medium !rounded-button hover:bg-gray-50 transition-colors whitespace-nowrap">
+                    Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-6">Achievements</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-16">
+                Recognition of my dedication and technical expertise through competitions and challenges.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Hackathon Achievement -->
+                <div class="bg-white rounded-lg shadow-sm p-8 border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-green-100 text-primary rounded-lg mr-4">
+                            <i class="ri-trophy-line ri-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">2nd Place - College Hackathon</h3>
+                            <p class="text-gray-600">2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                       Led a team of four developers to create a Java console-based food ordering system, securing 2nd place among 20 teams in an intra-college hackathon.
+                    </p>
+                </div>
+                <!-- QCFI Achievement -->
+                <div class="bg-white rounded-lg shadow-sm p-8 border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mr-4">
+                            <i class="ri-medal-line ri-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold">3rd Place - QCFI Competition</h3>
+                            <p class="text-gray-600">2023</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">
+                        Recognized for demonstrating the importance of effective communication, focusing on enhancing communication among students to foster better understanding and collaboration, at the QCFI (Quality Circle Forum of India) competition.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gradient-to-b from-white to-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-6">My Skills</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-16">
+                I've developed a diverse set of skills throughout my academic and project experiences. Here's a visual representation of my technical proficiency.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <!-- Frontend Skills -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-8">Frontend Development</h3>
+                    <!-- HTML Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">HTML</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <!-- CSS Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">CSS</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <!-- JavaScript Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">JavaScript</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="80%"></div>
+                        </div>
+                    </div>
+                    <!-- React Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">React JS</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Backend Skills -->
+                <div>
+                    <h3 class="text-xl font-semibold mb-8">Backend Development</h3>
+                    <!-- Java Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">Java</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <!-- SQL Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">SQL</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="70%"></div>
+                        </div>
+                    </div>
+                    <!-- Node.js Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">Node.js</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="65%"></div>
+                        </div>
+                    </div>
+                    <!-- PHP Skill -->
+                    <div class="mb-6">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">PHP</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="h-3 bg-gray-200 rounded-full overflow-hidden">
+                            <div class="skill-progress h-full bg-primary rounded-full w-0" data-width="60%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Future Learning -->
+            <div class="mt-16 text-center">
+                <h3 class="text-xl font-semibold mb-4">Future Learning Interests</h3>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    I'm always looking to expand my skillset. Currently, I'm interested in exploring artificial intelligence, machine learning, and cloud technologies to enhance my development capabilities.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <span class="px-4 py-2 bg-green-50 text-green-700 rounded-full">Artificial Intelligence</span>
+                    <span class="px-4 py-2 bg-red-50 text-red-700 rounded-full">Machine Learning</span>
+                    <span class="px-4 py-2 bg-green-50 text-green-700 rounded-full">Cloud Computing</span>
+                    <span class="px-4 py-2 bg-red-50 text-red-700 rounded-full">DevOps</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-6">Get In Touch</h2>
+            <p class="text-gray-600 text-center max-w-2xl mx-auto mb-16">
+                I'm currently open to new opportunities and would love to discuss how I can contribute to your team. Feel free to reach out through any of the following channels.
+            </p>
+            <div class="max-w-2xl mx-auto">
+                <h3 class="text-2xl font-semibold mb-8">Contact Information</h3>
+                <div class="space-y-6">
+                    <!-- Email -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mr-4">
+                            <i class="ri-mail-line ri-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium mb-1">Email</h4>
+                            <a href="mailto:npsravankumar@gmail.com" class="text-gray-600 hover:text-primary">npsravankumar@gmail.com</a>
+                        </div>
+                    </div>
+                    <!-- Phone -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mr-4">
+                            <i class="ri-phone-line ri-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium mb-1">Phone</h4>
+                            <a href="tel:+917382698528" class="text-gray-600 hover:text-primary">+91 7382 698 528</a>
+                        </div>
+                    </div>
+                    <!-- Location -->
+                    <div class="flex items-start">
+                        <div class="w-12 h-12 flex items-center justify-center bg-blue-100 text-primary rounded-lg mr-4">
+                            <i class="ri-map-pin-line ri-lg"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-medium mb-1">Location</h4>
+                            <p class="text-gray-600">India</p>
+                        </div>
+                    </div>
+                    <!-- Social Links -->
+                    <div class="pt-6">
+                        <h4 class="text-lg font-medium mb-4">Connect With Me</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://github.com/npvsravan" class="w-10 h-10 flex items-center justify-center bg-gray-200 hover:bg-primary hover:text-white rounded-full transition-colors">
+                                <i class="ri-github-fill"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/npsravanreddy" class="w-10 h-10 flex items-center justify-center bg-gray-200 hover:bg-primary hover:text-white rounded-full transition-colors">
+                                <i class="ri-linkedin-fill"></i>
+                            </a>
+                            <a href="https://leetcode.com/u/npsravankumar/" class="w-10 h-10 flex items-center justify-center bg-gray-200 hover:bg-primary hover:text-white rounded-full transition-colors">
+                            
+                                   <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" style="height: 20px;">
+                            </a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <a href="#home" class="text-xl font-semibold">Sravan Kumar</a>
+                    <p class="text-gray-400 mt-2">Web Developer & Computer Science Student</p>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <a href="#home" class="text-gray-300 hover:text-white">Home</a>
+                    <a href="#about" class="text-gray-300 hover:text-white">About</a>
+                    <a href="#projects" class="text-gray-300 hover:text-white">Projects</a>
+                    <a href="#skills" class="text-gray-300 hover:text-white">Skills</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white">Contact</a>
+                </div>
+            </div>
+            <hr class="border-gray-700 my-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                    © 2025 Neellaparla Venkata Sravan Kumar Reddy. All rights reserved.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="ri-github-fill ri-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="ri-linkedin-fill ri-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white">
+                        <i class="ri-code-box-line ri-lg"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center opacity-0 invisible transition-all duration-300">
+        <i class="ri-arrow-up-line ri-lg"></i>
+    </button>
+    <script src="script.js"></script>
+</body>
